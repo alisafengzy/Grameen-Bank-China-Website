@@ -1,0 +1,302 @@
+/* About page */
+
+@import url('https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    border : solid 0px gray;
+}
+
+body{
+    margin : 0px;
+    background: #F3E6DF;
+}
+
+.grid-container{
+    min-height : 100vh;
+
+    display : grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    grid-template-rows: 120px minmax(80vh, auto) minmax(100vh, auto) minmax(40vh, auto) 75px;
+
+    position : relative;
+}
+
+header {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header, #external-Links, footer{
+    grid-column : 1/-1;
+}
+
+header, #external-Links, footer{
+    background : #F3E6DF;
+}
+
+nav{
+    border : solid 0px gray;
+}
+
+nav ul{
+    border : solid 0px pink;
+
+    list-style : none;
+    padding : 0px;
+    margin : 0px;
+
+    display : flex;
+    justify-content: center;
+}
+
+.title {
+    position: absolute;
+    left: 30px;
+    top: 50%;
+
+    display: flex;
+    align-items: center;
+
+    font-family: "Inria Serif", serif;
+    font-size: 26pt;
+    font-weight: bold;
+    color: white;
+}
+
+.title img {
+    width: 40px;
+    height: 40px;
+}
+
+nav ul li{
+    min-width : 100px;
+    display : flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul li a:link{
+    font-family: "Inria Serif", serif;
+    text-decoration : none;
+    color : black;
+    font-size : 14pt;
+}
+
+nav ul li a:visited {
+    color: pink;
+}
+
+/* Vision */
+
+#vision{
+    grid-column : 1/-1;
+    display : grid;
+    grid-template-columns : 40% 60%;
+    align-items : center;
+    background : #F3E6DF;
+    padding : 30px;
+}
+
+#vision img{
+    width : 100%;
+    min-width: 400px;
+    max-width: 600px;
+    height : auto;
+}
+
+#vision-content{
+    padding : 40px;
+    display : flex;
+    flex-direction : column;
+    justify-content : center;
+}
+
+#vision-content h2{
+    font-family : "Inria Serif", serif;
+    font-size : 28pt;
+}
+
+#vision-content p{
+    font-family : "Inter", sans-serif;
+    font-size : 24pt;
+    font-style : italic;
+    color : #888888;
+}
+
+#Loan{
+    width : 300px;
+    height : 65px;
+    background : #E8C5C5;
+    color : black;
+    border : solid 1px #777777;
+    border-radius : 20px;
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    font-family : "Inter", sans-serif;
+    font-size : 14pt;
+    font-style : italic;
+    margin-top : 60px;
+    align-self : center;
+    text-decoration: none;
+}
+
+/* Main */
+
+main{
+    grid-column : 1/-1;
+    position : relative;
+    min-height : 100vh;
+    padding : 40px;
+    display : block;
+}
+
+#text{
+    position : relative;
+    z-index : 5;
+    width : 45%;
+}
+
+#text h2{
+    font-family : "Inria Serif", serif;
+}
+
+#text p{
+    font-family : "Inter", sans-serif;
+    width : 90%;
+}
+#mission-image img{
+    background : #F3E6DF;
+    display : flex;
+    align-items: right;
+    justify-content: right;
+}
+
+#mission-image img{
+    width : 100%;
+}
+
+
+/* founder */
+
+#founder {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    align-items: center;
+}
+
+#founder-himself img {
+    width: 100%;
+}
+
+#founder-content {
+    padding: 30px;
+}
+
+#founder-himself img{
+    width : 100%;
+}
+
+/* Gao Zhan */
+
+#高战heself{
+    background : #F3E6DF;
+    display : flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#高战heself img{
+    width : 100%;
+}
+
+#高战{
+    background : #F3E6DF;
+    display : flex;
+    flex-direction : column;
+    justify-content : center;
+    padding : 30px;
+}
+
+#高战 h2, #高战 h3{
+    font-family : "Inria Serif", serif;
+}
+
+#高战 p{
+    font-family : "Inter", sans-serif;
+}
+
+/* External Links */
+
+#external-Links{
+    display : flex;
+    align-items: center;
+    font-family: "Inria Serif", serif;
+}
+
+#external-Links ul{
+    list-style : none;
+    padding : 0px;
+    margin : 0px;
+    width : 100%;
+}
+
+#external-Links ul li{
+    margin : 30px;
+}
+
+#external-Links img{
+    width : 40px;
+    position : static;
+    top : 10px;
+    right :25px;
+}
+
+#external-Links a:link{
+    color : white;
+    text-decoration : none;
+}
+
+#external-Links a:visited{
+    color : white;
+}
+
+#external-Links a:hover{
+    text-decoration : underline;
+}
+
+/* Footer */
+
+footer{
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inria Serif", serif;
+}
+
+footer ul{
+    list-style : none;
+    padding : 0px;
+    margin : 0px;
+
+    display : flex;
+    justify-content: center;
+}
+
+footer ul li{
+    min-width : 100px;
+    text-align : center;
+}
+
+footer a:link{
+    color : black;
+    text-decoration: none;
+}
+
+footer a:visited {
+    color: pink;
+}

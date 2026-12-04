@@ -1,0 +1,601 @@
+/* About page */
+
+@import url('https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    border : solid 0px gray;
+}
+
+body{
+    margin : 0px;
+    background: #F3E6DF;
+}
+
+.grid-container {
+    min-height: 100vh;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    grid-template-rows: 120px 1fr 75px;
+
+    position: relative;
+}
+
+header {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header, #external-Links, footer{
+    grid-column : 1/-1;
+}
+
+header, #external-Links, footer{
+    background : #F3E6DF;
+}
+
+nav{
+    border : solid 0px gray;
+    width: 100%;
+}
+
+nav ul{
+    border : solid 0px pink;
+
+    list-style : none;
+    padding : 0px;
+    margin : 0px;
+
+    display : flex;
+    justify-content: center;
+}
+
+.title {
+    position: absolute;
+    left: 30px;
+    top: 50%;
+
+    display: flex;
+    align-items: center;
+
+    font-family: "Inria Serif", serif;
+    font-size: 26pt;
+    font-weight: bold;
+    color: white;
+}
+
+.title img {
+    width: auto;
+    height: 80px;
+}
+
+nav ul li{
+    min-width : 100px;
+    display : flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul li a:link{
+    font-family: "Inria Serif", serif;
+    text-decoration : none;
+    color : black;
+    font-size : 14pt;
+}
+
+nav ul li a:visited {
+    color: pink;
+}
+
+/* Vision */
+
+#vision{
+    grid-column : 1/-1;
+    display : grid;
+    grid-template-columns : 40% 60%;
+    align-items : center;
+    background : #F3E6DF;
+    padding : 30px;
+}
+
+#vision img{
+    width : 100%;
+    min-width: 400px;
+    max-width: 600px;
+    height : auto;
+}
+
+#vision-content{
+    padding : 40px;
+    display : flex;
+    flex-direction : column;
+    justify-content : center;
+}
+
+#vision-content h2{
+    font-family : "Inria Serif", serif;
+    font-size : 28pt;
+}
+
+#vision-content p{
+    font-family : "Inter", sans-serif;
+    font-size : 24pt;
+    font-style : italic;
+    color : #888888;
+}
+
+#Loan{
+    width : 300px;
+    height : 65px;
+    background : #E8C5C5;
+    color : black;
+    border : solid 1px #777777;
+    border-radius : 20px;
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    font-family : "Inter", sans-serif;
+    font-size : 14pt;
+    font-style : italic;
+    margin-top : 60px;
+    align-self : center;
+    text-decoration: none;
+}
+
+/* Main */
+
+main{
+    grid-column : 1/-1;
+    position : relative;
+    min-height : 100vh;
+    padding : 40px;
+    display: block;
+}
+
+#使命{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    align-items: center;
+
+}
+
+#text h2{
+    font-family : "Inria Serif", serif;
+}
+
+#text p{
+    font-family : "Inter", sans-serif;
+    width : 90%;
+
+}
+
+
+#mission-image img{
+    width : 100%;
+}
+
+
+/* founder */
+
+#founder {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    align-items: center;
+}
+
+#founder-himself img {
+    width: 100%;
+}
+
+#founder-content {
+    padding: 30px;
+}
+
+/* Gao Zhan */
+
+#高战heself{
+    background : #F3E6DF;
+    display : flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#高战heself img{
+    width : 100%;
+}
+
+#高战{
+    background : #F3E6DF;
+    display : flex;
+    flex-direction : column;
+    justify-content : center;
+    padding : 30px;
+}
+
+#高战 h2, #高战 h3{
+    font-family : "Inria Serif", serif;
+}
+
+#高战 p{
+    font-family : "Inter", sans-serif;
+}
+
+/* External Links */
+
+#external-Links{
+    display : flex;
+    align-items: center;
+    font-family: "Inria Serif", serif;
+}
+
+#external-Links ul{
+    list-style : none;
+    padding : 0px;
+    margin : 0px;
+    width : 100%;
+}
+
+#external-Links ul li{
+    margin : 30px;
+}
+
+#external-Links img{
+    width : 40px;
+    position : static;
+    top : 10px;
+    right :25px;
+}
+
+#external-Links a:link{
+    color : white;
+    text-decoration : none;
+}
+
+#external-Links a:visited{
+    color : white;
+}
+
+#external-Links a:hover{
+    text-decoration : underline;
+}
+
+/* Footer */
+
+footer{
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inria Serif", serif;
+}
+
+footer ul{
+    list-style : none;
+    padding : 0px;
+    margin : 0px;
+
+    display : flex;
+    justify-content: center;
+}
+
+footer ul li{
+    min-width : 100px;
+    text-align : center;
+}
+
+footer a:link{
+    color : black;
+    text-decoration: none;
+}
+
+footer a:visited {
+    color: pink;
+}
+
+
+/* Loan page */
+
+#loan-hero {
+    grid-column: 1/-1;
+
+    display: grid;
+    grid-template-columns: 40% 60%;
+    align-items: center;
+
+    padding: 40px;
+    padding-left: 0;
+}
+
+#loan-content {
+    padding: 40px;
+}
+
+#loan-content h1 {
+    font-family: "Inria Serif", serif;
+    font-size: 32pt;
+}
+
+#loan-content p {
+    font-family: "Inter", sans-serif;
+    font-size: 16pt;
+    color: #888888;
+    width: 90%;
+}
+
+
+#loan-hero img {
+    width: 100%;
+}
+
+
+/* Loan Information */
+
+#loan-information {
+    grid-column: 1/-1;
+    padding: 40px;
+    text-align: center;
+}
+
+#loan-information h1 {
+    font-family: "Inria Serif", serif;
+    font-size: 28pt;
+}
+
+#loan-information div {
+    display: inline-block;
+    width: 25%;
+    margin: 15px;
+    padding: 20px;
+    background: #E8C5C5;
+}
+
+#loan-information h2 {
+    font-family: "Inria Serif", serif;
+}
+
+#loan-information p {
+    font-family: "Inter", sans-serif;
+}
+
+
+/* Loan Contact */
+
+#loan-contact {
+    grid-column: 1/-1;
+    background: #E8C5C5;
+    padding: 50px;
+    text-align: center;
+}
+
+#loan-contact h1 {
+    font-family: "Inria Serif", serif;
+}
+
+#loan-contact p {
+    font-family: "Inter", sans-serif;
+}
+/*email*/
+#email {
+    grid-column: 1/-1;
+
+    display: grid;
+    grid-template-columns: 50% 50%;
+    align-items: center;
+
+    padding: 40px;
+}
+
+#email-content {
+    padding: 40px;
+}
+
+#email-content h1 {
+    font-family: "Inria Serif", serif;
+    font-size: 32pt;
+}
+
+#email-content p {
+    font-family: "Inter", sans-serif;
+    font-size: 16pt;
+    color: #888888;
+    width: 90%;
+}
+
+
+
+#email img {
+    width: 100%;
+}
+
+/* Contact Us */
+
+#contact-us {
+    grid-column: 1/-1;
+    background: #E8C5C5;
+    padding: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#contact-content {
+    max-width: 750px;
+}
+
+#contact-content h1 {
+    font-family: "Inria Serif", serif;
+    font-size: 32pt;
+}
+
+#contact-content h2 {
+    font-family: "Inria Serif", serif;
+}
+
+#contact-content p {
+    font-family: "Inter", sans-serif;
+    font-size: 14pt;
+    line-height: 1.8;
+}
+
+#contact-content h3 {
+    font-family: "Inria Serif", serif;
+}
+
+#contact-content a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 180px;
+    height: 50px;
+
+    background: #F3E6DF;
+    color: black;
+    border: 1px solid #777;
+     border-radius: 20px;
+
+    font-family: "Inter", sans-serif;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+#contact-content a:hover {
+    background: white;
+}
+
+
+/* =================================
+   Our Impact Page
+================================= */
+
+.impact-page {
+    grid-template-rows: 120px auto 75px;
+}
+
+
+/* Stories Introduction */
+
+#stories {
+    grid-column: 1/-1;
+    padding: 40px;
+}
+
+#stories > h1 {
+    font-family: "Inria Serif", serif;
+    font-size: 32pt;
+    text-align: center;
+}
+
+.stories-intro {
+    font-family: "Inter", sans-serif;
+    font-size: 14pt;
+    line-height: 1.8;
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+
+/* Individual Story */
+
+.story {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    align-items: center;
+    gap: 30px;
+
+    margin-bottom: 100px;
+    padding: 20px;
+}
+
+.story img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+
+/* Story Text */
+
+.story-content {
+    padding: 30px;
+}
+
+.story-content h2 {
+    font-family: "Inria Serif", serif;
+    font-size: 26pt;
+}
+
+.story-content h3 {
+    font-family: "Inria Serif", serif;
+    font-size: 16pt;
+    color: #888888;
+}
+
+.story-content p {
+    font-family: "Inter", sans-serif;
+    font-size: 13pt;
+    line-height: 1.9;
+}
+
+
+/* Story Quote */
+
+.story-content blockquote {
+    font-family: "Inria Serif", serif;
+    font-size: 17pt;
+    font-style: italic;
+
+    background: #E8C5C5;
+    padding: 20px;
+    margin: 30px 0;
+
+    border-left: 4px solid #C58E8E;
+}
+
+
+/* Reverse Story 2 */
+
+.story.reverse img {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.story.reverse .story-content {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .story {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-bottom: 50px;
+    }
+
+    .story img {
+        height: 300px;
+    }
+
+    .story.reverse img,
+    .story.reverse .story-content {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .story-content {
+        padding: 15px;
+    }
+
+    #stories {
+        padding: 20px;
+    }
+
+}
